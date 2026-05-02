@@ -1,0 +1,10 @@
+diff --git a/app.py b/app.py
+--- a/app.py
++++ b/app.py
+@@ -1,2 +1,5 @@
+ import subprocess
++api_key = "abc123456789abcdef"
++subprocess.run("curl " + url, shell=True)
++# TODO: add tests
+ print("done")
+
